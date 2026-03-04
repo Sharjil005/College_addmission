@@ -1,0 +1,184 @@
+.header {
+    margin-bottom: 2rem;
+}
+
+.pageTitle {
+    font-size: 2rem;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.statCard {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    border-left: 4px solid #cbd5e1;
+}
+
+.blue {
+    border-left-color: #3b82f6;
+}
+
+.amber {
+    border-left-color: #f59e0b;
+}
+
+.green {
+    border-left-color: #10b981;
+}
+
+.red {
+    border-left-color: #ef4444;
+}
+
+.statIcon {
+    font-size: 2.5rem;
+    background: #f8fafc;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.statCard h3 {
+    color: var(--text-light);
+    font-size: 0.875rem;
+    font-family: var(--font-body);
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.statNumber {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.seatWidget {
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2rem;
+}
+
+.seatWidget h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.progressBar {
+    height: 12px;
+    background-color: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
+
+.progressFill {
+    height: 100%;
+    background-color: var(--primary-navy);
+    border-radius: 999px;
+    transition: width 1s ease;
+}
+
+.seatMeta {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    text-align: right;
+}
+
+/* Table */
+.tableHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.tableHeader h2 {
+    margin-bottom: 0;
+    font-size: 1.5rem;
+}
+
+.tableResponsive {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.table th {
+    padding: 1rem;
+    background-color: #f8fafc;
+    color: #64748b;
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.table td {
+    padding: 1rem;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.tdId {
+    font-family: monospace;
+    color: var(--text-light);
+}
+
+.tdName {
+    font-weight: 500;
+    color: var(--primary-navy);
+}
+
+.viewLink {
+    color: var(--info);
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 0.875rem;
+    border: 1px solid var(--info);
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.viewLink:hover {
+    background-color: var(--info);
+    color: white;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 3rem !important;
+    color: var(--text-light);
+}
+
+.tableLoading {
+    text-align: center;
+    padding: 2rem;
+    color: var(--primary-navy);
+    font-weight: 500;
+}

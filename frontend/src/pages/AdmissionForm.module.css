@@ -1,0 +1,156 @@
+.formTitle {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.stepContent {
+    animation: fadeIn 0.3s ease-in-out;
+    min-height: 350px;
+}
+
+.stepHeader {
+    color: var(--primary-navy);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.formHint {
+    font-size: 0.8rem;
+    color: var(--text-light);
+    margin-top: 0.25rem;
+}
+
+.errorBox {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #ef4444;
+}
+
+/* Branch Grid */
+.branchGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.hiddenRadio {
+    display: none;
+}
+
+.branchOption {
+    display: block;
+    cursor: pointer;
+}
+
+.branchContent {
+    padding: 1.25rem;
+    border: 2px solid #e2e8f0;
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+    height: 100%;
+    position: relative;
+}
+
+.branchContent h4 {
+    margin-bottom: 0.5rem;
+    font-family: var(--font-body);
+    color: var(--text-dark);
+}
+
+.seatsAvailable {
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+.branchOption:hover .branchContent {
+    border-color: #cbd5e1;
+    background-color: #f8fafc;
+}
+
+.selectedBranch .branchContent {
+    border-color: var(--primary-navy);
+    background-color: #eff6ff;
+    box-shadow: 0 0 0 1px var(--primary-navy);
+}
+
+.waitlistBadge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: #fee2e2;
+    color: #991b1b;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* Review Section */
+.reviewSection {
+    margin-bottom: 1.5rem;
+    padding: 1.25rem;
+    background-color: #f8fafc;
+    border-radius: var(--radius-md);
+}
+
+.reviewSection h4 {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    margin-bottom: 1rem;
+    border-bottom: 1px dashed #cbd5e1;
+    padding-bottom: 0.5rem;
+}
+
+.reviewGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.rLabel {
+    color: var(--text-light);
+    margin-right: 0.5rem;
+    font-weight: 500;
+}
+
+.declaration {
+    background-color: #fffbeb;
+    padding: 1.25rem;
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--warning);
+    font-size: 0.9rem;
+    color: #92400e;
+    margin-top: 2rem;
+}
+
+.formActions {
+    display: flex;
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .reviewGrid {
+        grid-template-columns: 1fr;
+    }
+}
